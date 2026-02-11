@@ -1,0 +1,75 @@
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# IDE Files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs & Temp
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# Model Files (VERY IMPORTANT)
+# =========================
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.safetensors
+
+# Ignore full models folder but keep structure
+models/*
+!models/.gitkeep
+
+# Specifically ignore YOLO model
+yolov8n.pt
+
+# =========================
+# Output Results
+# =========================
+outputs/*
+!outputs/.gitkeep
+
+# =========================
+# Large Images / Dataset
+# =========================
+images/*
+!images/.gitkeep
+
+# Logos (agar production assets hain to remove this block)
+# logos/*
+# !logos/.gitkeep
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
